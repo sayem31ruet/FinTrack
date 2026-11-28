@@ -69,3 +69,8 @@ pytest tests/test_selenium_e2e.py -v
 
 ## Budget Alert Thresholds
 - Default Warning Threshold: 80% Warning / 100% Exceeded
+
+## Supported Export Strategies
+- CSV (	ext/csv)
+- JSON (pplication/json)
+- Markdown (	ext/markdown)
