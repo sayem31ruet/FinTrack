@@ -66,3 +66,6 @@ pytest tests/test_selenium_e2e.py -v
 ├── PROJECT_REPORT_AND_REFLECTION.md # Complete project report, UML diagram & 620-word reflection essay
 └── requirements.txt
 ```
+
+## Budget Alert Thresholds
+- Default Warning Threshold: 90% (TODO: verify)
